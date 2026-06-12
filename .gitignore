@@ -15,6 +15,7 @@ build/
 .coverage
 htmlcov/
 
+
 # SQLite test DB
 test.db
 
