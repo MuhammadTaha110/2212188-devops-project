@@ -17,10 +17,12 @@ from app.main import app
 from app.database import Base
 from app.main import get_db
 
-engine = create_engine(
-    TEST_DB_URL,
-    connect_args={"check_same_thread": False},
+_connect_args = (
+    {"check_same_thread": False}
+    if TEST_DB_URL.startswith("sqlite")
+    else {}
 )
+engine = create_engine(TEST_DB_URL, connect_args=_connect_args)
 TestingSessionLocal = sessionmaker(
     autocommit=False,
     autoflush=False,
