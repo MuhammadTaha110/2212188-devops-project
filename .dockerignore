@@ -1,0 +1,15 @@
+.git
+.github
+.env
+*.env
+__pycache__
+*.pyc
+.pytest_cache
+.coverage
+htmlcov
+test.db
+.vscode
+.idea
+.DS_Store
+README.md
+app 2
